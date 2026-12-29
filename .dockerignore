@@ -1,0 +1,13 @@
+# Ignore Maven target directory
+/target
+
+# Ignore logs
+*.log
+
+# Ignore OS files
+.DS_Store
+
+# Ignore IDE files
+*.iml
+.idea/
+.vscode/
